@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akash Degavath — Portfolio</title>
+  <meta name="description" content="Portfolio of Akash Degavath — Third-year B.Tech student at Vasavi College of Engineering, Hyderabad. Explore projects, skills, and achievements.">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦇</text></svg>">
+</head>
+<body>
+
+  <!-- Noise texture overlay for film grain feel -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Navigation
+       ═══════════════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Akash Degavath — Home">
+        <!-- Abstract bat/wing motif logo -->
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4 C20 12, 8 16, 2 20 C8 22, 14 28, 18 34 C20 30, 22 26, 24 22 C26 26, 28 30, 30 34 C34 28, 40 22, 46 20 C40 16, 28 12, 24 4Z" />
+        </svg>
+      </a>
+
+      <div class="nav__links" id="navLinks" role="menubar">
+        <a href="#hero" class="nav__link active" role="menuitem">Home</a>
+        <a href="#about" class="nav__link" role="menuitem">About</a>
+        <a href="#projects" class="nav__link" role="menuitem">Projects</a>
+        <a href="#skills" class="nav__link" role="menuitem">Skills</a>
+        <a href="#achievements" class="nav__link" role="menuitem">Achievements</a>
+        <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+        <a href="#resume" class="nav__cta" role="menuitem" id="navResumeCTA">
+          Let's Build
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <button class="nav__hamburger" id="navHamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Hero Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <img
+        class="hero__skyline parallax-layer"
+        src="assets/images/hero-skyline.jpg"
+        alt=""
+        loading="eager"
+        fetchpriority="high"
+        data-parallax-speed="0.3"
+      >
+      <div class="hero__gradient"></div>
+      <div class="hero__signal"></div>
+      <!-- Abstract bat wings motif -->
+      <svg class="hero__bat-motif" viewBox="0 0 500 400" aria-hidden="true">
+        <path d="M250 20 C220 80, 120 100, 20 140 C80 160, 140 220, 180 300 C200 260, 230 220, 250 180 C270 220, 300 260, 320 300 C360 220, 420 160, 480 140 C380 100, 280 80, 250 20Z" fill="currentColor" opacity="0.5"/>
+        <path d="M250 60 C230 100, 160 120, 80 150 C120 165, 160 200, 190 260 C205 235, 230 210, 250 180 C270 210, 295 235, 310 260 C340 200, 380 165, 420 150 C340 120, 270 100, 250 60Z" fill="currentColor" opacity="0.3"/>
+      </svg>
+    </div>
+
+    <div class="container hero__content">
+      <p class="section-label reveal">Engineering Student • Problem Solver</p>
+      <h1 class="hero__headline reveal reveal-delay-1" id="heroHeadline"></h1>
+      <p class="hero__subtext reveal reveal-delay-2" id="heroSubtext"></p>
+      <div class="hero__actions reveal reveal-delay-3">
+        <a href="#projects" class="btn btn--primary" id="heroExploreBtn">
+          Explore My Work
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#resume" class="btn btn--outline" id="heroResumeBtn">
+          Download Resume
+        </a>
+      </div>
+      <div class="hero__scroll-hint reveal reveal-delay-4">
+        <span class="scroll-line" aria-hidden="true"></span>
+        Scroll to explore
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       About Section
+       ═══════════════════════════════════════════════════════ -->
+  <div class="gold-divider" aria-hidden="true"></div>
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div>
+          <p class="section-label reveal">Who I Am</p>
+          <h2 class="section-title reveal reveal-delay-1">About <span class="gold">Me</span></h2>
+          <p class="about__bio reveal reveal-delay-2" id="aboutBio"></p>
+          <div class="about__interests reveal reveal-delay-3" id="aboutInterests"></div>
+        </div>
+        <div class="about__stats reveal reveal-delay-2" id="aboutStats">
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="about__stat-label">Education</div>
+            <div class="about__stat-value">B.Tech, 3rd Year</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="about__stat-label">Location</div>
+            <div class="about__stat-value" id="aboutLocation">Hyderabad, India</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2v11z"/></svg>
+            </div>
+            <div class="about__stat-label">College</div>
+            <div class="about__stat-value">Vasavi CE</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 4v6l4 2"/></svg>
+            </div>
+            <div class="about__stat-label">Focus</div>
+            <div class="about__stat-value">Full-Stack Dev</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Projects Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="projects__header">
+        <div>
+          <p class="section-label reveal">Selected Work</p>
+          <h2 class="section-title reveal reveal-delay-1">Featured <span class="gold">Projects</span></h2>
+          <p class="section-subtitle reveal reveal-delay-2">Ideas. Code. Real-world impact.</p>
+        </div>
+      </div>
+      <div class="projects__grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Skills Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <p class="section-label reveal">Tools & Technologies</p>
+      <h2 class="section-title reveal reveal-delay-1"><span class="gold">Skills</span></h2>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-bottom: var(--space-2xl);">A stronger tomorrow builds on a broader toolkit.</p>
+      <div class="skills__grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Coding Profiles Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="profiles" id="codingProfiles">
+    <div class="container">
+      <p class="section-label reveal">Coding Profiles</p>
+      <h2 class="section-title reveal reveal-delay-1">Where I <span class="gold">Code</span></h2>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-bottom: var(--space-2xl);">Find me across these platforms.</p>
+      <div class="profiles__grid" id="profilesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Achievements Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <p class="section-label reveal">Milestones</p>
+      <h2 class="section-title reveal reveal-delay-1">Achievements & <span class="gold">Work</span></h2>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-bottom: var(--space-2xl);">Progress drives purpose.</p>
+      <div class="achievements__grid" id="achievementsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Resume Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="resume" id="resume">
+    <div class="container">
+      <div class="resume__card reveal">
+        <div class="resume__info">
+          <p class="section-label">Resume</p>
+          <h2 class="resume__title">Download My <span class="gold">Resume</span></h2>
+          <p class="resume__desc">Get a comprehensive overview of my education, skills, projects, and experience in a single document.</p>
+        </div>
+        <a href="" class="resume__btn" id="resumeDownloadBtn" download aria-label="Download resume as PDF">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Contact Section
+       ═══════════════════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__bg" aria-hidden="true">
+      <img src="assets/images/contact-bg.jpg" alt="" loading="lazy">
+    </div>
+    <div class="container contact__content">
+      <div>
+        <p class="section-label reveal">Get In Touch</p>
+        <h2 class="contact__title reveal reveal-delay-1">Let's Build Something <span class="gold">Meaningful.</span></h2>
+        <p class="contact__subtitle reveal reveal-delay-2">Open to opportunities, collaborations, and interesting conversations.</p>
+        <div class="contact__links reveal reveal-delay-3" id="contactLinks"></div>
+      </div>
+      <div class="contact__visual reveal" aria-hidden="true">
+        <!-- Large abstract bat silhouette -->
+        <svg viewBox="0 0 500 400" fill="currentColor">
+          <path d="M250 20 C220 80, 120 100, 20 140 C80 160, 140 220, 180 300 C200 260, 230 220, 250 180 C270 220, 300 260, 320 300 C360 220, 420 160, 480 140 C380 100, 280 80, 250 20Z" opacity="0.6"/>
+          <path d="M250 60 C230 100, 160 120, 80 150 C120 165, 160 200, 190 260 C205 235, 230 210, 250 180 C270 210, 295 235, 310 260 C340 200, 380 165, 420 150 C340 120, 270 100, 250 60Z" opacity="0.4"/>
+          <path d="M250 100 C240 120, 200 135, 140 155 C170 165, 190 190, 210 230 C220 215, 240 200, 250 185 C260 200, 280 215, 290 230 C310 190, 330 165, 360 155 C300 135, 260 120, 250 100Z" opacity="0.2"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       Footer
+       ═══════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="footer__text">
+        Designed & built with purpose by <span class="gold" id="footerName">Akash Degavath</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

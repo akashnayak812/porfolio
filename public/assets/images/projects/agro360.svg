@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bgGlow-agro360" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1c1c24" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0a0a0d" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="goldBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#d4a843" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad-agro360" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#d4a843" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(212, 168, 67, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGlow-agro360)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+
+  <!-- Cybernetic Gotham Accents -->
+  <circle cx="700" cy="80" r="140" fill="#10b981" opacity="0.06"/>
+  <circle cx="100" cy="380" r="180" fill="#d4a843" opacity="0.04"/>
+
+  <!-- Glowing Corner Brackets -->
+  <path d="M 30 60 L 30 30 L 60 30" fill="none" stroke="#d4a843" stroke-width="2" opacity="0.4"/>
+  <path d="M 770 60 L 770 30 L 740 30" fill="none" stroke="#d4a843" stroke-width="2" opacity="0.4"/>
+  <path d="M 30 390 L 30 420 L 60 420" fill="none" stroke="#d4a843" stroke-width="2" opacity="0.4"/>
+  <path d="M 770 390 L 770 420 L 740 420" fill="none" stroke="#d4a843" stroke-width="2" opacity="0.4"/>
+
+  <!-- Bat Wing Silhouette watermark in background -->
+  <g transform="translate(420, 160) scale(0.65)" opacity="0.07" fill="#d4a843">
+    <path d="M250 20 C220 80, 120 100, 20 140 C80 160, 140 220, 180 300 C200 260, 230 220, 250 180 C270 220, 300 260, 320 300 C360 220, 420 160, 480 140 C380 100, 280 80, 250 20Z"/>
+  </g>
+
+  <!-- Icon Container with Glow -->
+  <g transform="translate(60, 80)">
+    <rect width="72" height="72" rx="16" fill="#141419" stroke="url(#accentGrad-agro360)" stroke-width="2"/>
+    <g transform="translate(24, 24) scale(1)">
+      <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#10b981" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="156" y="112" font-family="Outfit, sans-serif" font-weight="800" font-size="34" fill="#f0ece4" letter-spacing="1">
+    Agro360
+  </text>
+  <text x="156" y="142" font-family="Inter, sans-serif" font-weight="600" font-size="12" fill="#d4a843" letter-spacing="2">
+    AI SMART FARMING & MULTILINGUAL VOICE
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="60" y1="185" x2="740" y2="185" stroke="rgba(212, 168, 67, 0.2)" stroke-width="1"/>
+
+  <!-- Metrics / Badges -->
+  <g transform="translate(60, 220)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="320" height="32" rx="8" fill="rgba(22, 22, 28, 0.85)" stroke="rgba(212, 168, 67, 0.25)" stroke-width="1"/>
+        <circle cx="16" cy="16" r="4" fill="#10b981"/>
+        <text x="32" y="21" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#f0ece4" letter-spacing="1">
+          90%+ MODEL ACCURACY
+        </text>
+      </g>
+    
+      <g transform="translate(0, 44)">
+        <rect width="320" height="32" rx="8" fill="rgba(22, 22, 28, 0.85)" stroke="rgba(212, 168, 67, 0.25)" stroke-width="1"/>
+        <circle cx="16" cy="16" r="4" fill="#10b981"/>
+        <text x="32" y="21" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#f0ece4" letter-spacing="1">
+          3+ REGIONAL LANGUAGES
+        </text>
+      </g>
+    
+      <g transform="translate(0, 88)">
+        <rect width="320" height="32" rx="8" fill="rgba(22, 22, 28, 0.85)" stroke="rgba(212, 168, 67, 0.25)" stroke-width="1"/>
+        <circle cx="16" cy="16" r="4" fill="#10b981"/>
+        <text x="32" y="21" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#f0ece4" letter-spacing="1">
+          THREE.JS 3D HUD
+        </text>
+      </g>
+    
+  </g>
+
+  <!-- Ambient Waveform / Visual HUD right side -->
+  <g transform="translate(480, 220)">
+    <rect width="260" height="120" rx="12" fill="rgba(17, 17, 21, 0.9)" stroke="rgba(212, 168, 67, 0.3)" stroke-width="1"/>
+    <text x="20" y="32" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#d4a843" letter-spacing="1.5">
+      SYSTEM STATUS: ACTIVE
+    </text>
+    <line x1="20" y1="46" x2="240" y2="46" stroke="rgba(212, 168, 67, 0.15)"/>
+    
+    <!-- Mini Graphic Equalizer / Data bars -->
+    <rect x="25" y="65" width="12" height="35" rx="3" fill="#10b981" opacity="0.8"/>
+    <rect x="45" y="75" width="12" height="25" rx="3" fill="#d4a843" opacity="0.7"/>
+    <rect x="65" y="55" width="12" height="45" rx="3" fill="#10b981" opacity="0.9"/>
+    <rect x="85" y="70" width="12" height="30" rx="3" fill="#d4a843" opacity="0.8"/>
+    <rect x="105" y="60" width="12" height="40" rx="3" fill="#10b981" opacity="0.85"/>
+    <rect x="125" y="80" width="12" height="20" rx="3" fill="#d4a843" opacity="0.7"/>
+    <rect x="145" y="50" width="12" height="50" rx="3" fill="#10b981" opacity="0.95"/>
+    <rect x="165" y="65" width="12" height="35" rx="3" fill="#d4a843" opacity="0.8"/>
+    <rect x="185" y="58" width="12" height="42" rx="3" fill="#10b981" opacity="0.85"/>
+    <rect x="205" y="72" width="12" height="28" rx="3" fill="#d4a843" opacity="0.75"/>
+    <rect x="225" y="62" width="12" height="38" rx="3" fill="#10b981" opacity="0.8"/>
+  </g>
+
+  <!-- Bottom Accent bar -->
+  <rect x="0" y="444" width="800" height="6" fill="url(#accentGrad-agro360)"/>
+</svg>

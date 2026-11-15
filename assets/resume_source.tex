@@ -1,0 +1,174 @@
+%-------------------------
+% ATS-Optimized Resume | Akash Degavath
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{array}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\usepackage{hyphenat}
+\usepackage{marvosym}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Tighter margins for one page
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-3pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%===========================================
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+%----------HEADING----------
+\begin{center}
+  {\LARGE \textbf{Akash Degavath}} \\[4pt]
+  \small
+  +91-9391236693 \quad $|$ \quad
+  \href{mailto:akashswaero@gmail.com}{akashswaero@gmail.com} \quad $|$ \quad
+  \href{https://www.linkedin.com/in/akash-degavath/}{linkedin.com/in/akash-degavath} \quad $|$ \quad
+  \href{https://github.com/akashnayak812}{github.com/akashnayak812}
+\end{center}
+\vspace{-8pt}
+
+%----------SUMMARY----------
+\section{Professional Summary}
+\vspace{1pt}
+\small{
+Full-stack developer and Computer Science undergraduate specializing in AI-integrated web applications, with production-level experience in React, Flask, Node.js, and Python ML pipelines. Architected and deployed Agro360, a multilingual AI farming platform featuring crop disease detection, yield prediction, and voice-powered regional-language assistance. Proficient in REST API design, relational and non-relational databases, and scalable system architecture. Solved 350+ DSA problems on LeetCode and CodeChef. Actively seeking software engineering roles to build impactful, AI-driven products at scale.
+}
+\vspace{-8pt}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Vasavi College of Engineering}{Hyderabad, Telangana}
+    {B.E. in Computer Science and Engineering \textemdash{} GPA: 8.63 / 10.0 \textemdash{} Currently Pursuing}{Aug 2025 -- May 2028 (Expected)}
+
+  \resumeSubheading
+    {Government Polytechnic College}{Warangal, Telangana}
+    {Diploma in Computer Engineering \textemdash{} GPA: 9.71 / 10.0 (Institute Rank: Top 5\%)}{Jun 2022 -- May 2025}
+
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%----------TECHNICAL SKILLS----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages:} Python, Java, JavaScript, TypeScript, C, C++ \\[2pt]
+    \textbf{Frontend:} React.js, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Three.js \\[2pt]
+    \textbf{Backend:} Flask, Node.js, Express.js, REST API Design, RESTful Microservices \\[2pt]
+    \textbf{Databases:} MySQL, MongoDB, Prisma ORM, Database Query Optimization \\[2pt]
+    \textbf{AI / ML:} scikit-learn, TensorFlow, OpenCV, NLP, Google Gemini AI, Machine Learning Pipelines \\[2pt]
+    \textbf{Tools \& Platforms:} Git, GitHub, Vite, Postman, VS Code, Vercel, Render \\[2pt]
+    \textbf{Concepts:} Data Structures \& Algorithms, OOP, DBMS, Operating Systems, Computer Networks, System Design, Agile Development, Software Engineering
+  }}
+\end{itemize}
+\vspace{-8pt}
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{Agro360 \textemdash{} AI-Powered Smart Farming Platform} $|$
+     \emph{React, Flask, Python, TensorFlow, scikit-learn, Gemini AI}}
+    {\href{https://github.com/akashnayak812/Agro360}{\color{blue}GitHub}}
+    \resumeItemListStart
+      \resumeItem{Architected a full-stack AI agriculture platform with \textbf{5+ ML-driven features} — crop recommendation, fertilizer guidance, yield prediction, and plant disease detection — using TensorFlow and OpenCV pipelines achieving \textbf{90\%+ model accuracy}.}
+      \resumeItem{Engineered Flask RESTful APIs integrating scikit-learn and Google Gemini AI, enabling \textbf{multilingual voice-powered farming assistance} across \textbf{3+ regional Indian languages}, expanding rural accessibility for non-English-speaking farmers.}
+      \resumeItem{Built a React frontend with Three.js 3D visualization, Tailwind CSS, and i18n internationalization, delivering a seamless \textbf{multi-language UX} optimized for low-bandwidth rural environments.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Kiraanam \textemdash{} Retail Store Management System} $|$
+     \emph{Next.js, TypeScript, Prisma ORM, MySQL}}
+    {\href{https://github.com/akashnayak812/Kiraanam}{\color{blue}GitHub}}
+    \resumeItemListStart
+      \resumeItem{Engineered a scalable full-stack POS and inventory management system for retail operations — handling product catalog, billing, sales records, and customer data — with Prisma ORM and MySQL query optimization reducing latency by \textbf{40\%}.}
+      \resumeItem{Implemented a real-time analytics dashboard tracking \textbf{10+ sales KPIs} with automated low-stock alerts, eliminating manual inventory checks and reducing stock-out incidents by an estimated \textbf{60\%}.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%----------ACHIEVEMENTS----------
+\section{Awards and Achievements}
+\begin{itemize}[leftmargin=0.2in]
+  \resumeItem{\textbf{Smart India Hackathon (SIH) 2024} \textemdash{} Qualified and competed among \textbf{100,000+ participants} in India's largest national hackathon, delivering a full-stack solution for a real-world government problem statement in \textbf{36 hours}.}
+  \resumeItem{\textbf{Aspire Leaders Program \textemdash{} Cohort 2} \textemdash{} Competitively selected for a \textbf{Harvard Business School}-initiated global leadership program focused on strategic leadership, networking, and cross-cultural communication.}
+  \resumeItem{\textbf{Competitive Programmer} \textemdash{} Solved \textbf{350+ DSA problems} on LeetCode and CodeChef covering arrays, graphs, dynamic programming, trees, and recursion.}
+  \resumeItem{\textbf{Full Stack Web Development \textemdash{} Apna College} \textemdash{} Completed MERN stack curriculum; built and deployed \textbf{3+ web applications} with REST APIs, authentication, and database integration.}
+\end{itemize}
+\vspace{-8pt}
+
+%----------POSITIONS----------
+\section{Positions of Responsibility}
+\begin{itemize}[leftmargin=0.2in]
+  \resumeItem{\textbf{Core Member, National Service Scheme (NSS)} \textemdash{} Led coordination of \textbf{5+ community outreach programs} and social welfare drives, demonstrating organizational leadership and civic engagement.}
+  \resumeItem{\textbf{Member, Vasavi Open Source Contribution Club} \textemdash{} Contributed code, bug fixes, and documentation to open-source repositories on GitHub; collaborated with multi-developer teams via Git-based workflows.}
+  \resumeItem{\textbf{Technology Team Member, Swayam ED-Cell} \textemdash{} Spearheaded tech logistics for \textbf{3+ entrepreneurship events} — startup showcases, developer talks, and workshops — serving \textbf{200+ student attendees}.}
+\end{itemize}
+
+\end{document}
