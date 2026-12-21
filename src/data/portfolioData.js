@@ -3,6 +3,8 @@
  * Source: assets/resume_source.tex & https://github.com/akashnayak812
  */
 
+const cgpa = "8.67 / 10.0";
+
 export const PORTFOLIO_DATA = {
   /* ── Personal Info ─────────────────────────────────────── */
   personal: {
@@ -27,9 +29,10 @@ export const PORTFOLIO_DATA = {
       "Hackathons",
     ],
     resumePath: "./assets/resume.pdf",
+    cgpa,
     stats: [
       { label: "Education", value: "B.E. in CSE, Vasavi CE", icon: "graduation" },
-      { label: "Current GPA", value: "8.63 / 10.0", icon: "award" },
+      { label: "Current CGPA", value: cgpa, icon: "award" },
       { label: "Diploma GPA", value: "9.71 / 10 (Top 5%)", icon: "check" },
       { label: "DSA Problems", value: "350+ Solved", icon: "code" },
     ],
@@ -38,7 +41,7 @@ export const PORTFOLIO_DATA = {
         institution: "Vasavi College of Engineering",
         location: "Hyderabad, Telangana",
         degree: "B.E. in Computer Science and Engineering",
-        score: "GPA: 8.63 / 10.0",
+        score: `CGPA: ${cgpa}`,
         period: "Aug 2025 – May 2028 (Expected)",
         status: "Currently Pursuing",
       },

@@ -1321,7 +1321,7 @@ ul, ol {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1060px) {
   :root {
     --space-xl: 1.5rem;
     --space-4xl: 4rem;
@@ -1351,6 +1351,8 @@ ul, ol {
     display: flex;
   }
 
+}
+@media (max-width: 768px) {
   .hero__headline {
     font-size: clamp(2rem, 10vw, 3.5rem);
   }
@@ -1571,3 +1573,35 @@ ul, ol {
   @keyframes artSpin{to{transform:rotate(360deg)}}
   @keyframes fly{to{stroke-dashoffset:-114}}
 }
+
+:root{color-scheme:dark;--text-muted:#a6a39d}
+.themeToggle{
+  display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;
+  background:var(--bg-card);color:var(--gold);border:1px solid var(--border-light);
+  border-radius:50%;cursor:pointer;transition:background .2s,transform .25s;
+}
+.themeToggle:hover{background:var(--gold-glow);transform:rotate(15deg)}
+.nav__hamburger{color:var(--text-primary)}
+@media(max-width:1060px){
+  .themeToggle{margin-left:auto;margin-right:16px}
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg-primary:#fffaf1;--bg-secondary:#f6efe4;--bg-card:#fff;
+  --bg-card-hover:#fffcf7;--bg-elevated:#f5ebda;--bg-glass:#fffffff0;--bg-glass-light:#ffffffa8;
+  --text-primary:#211c18;--text-secondary:#504840;--text-muted:#665c51;
+  --gold:#904900;--gold-light:#763900;--gold-dim:#875321;--text-gold:#854300;
+  --border-subtle:#59340930;--border-light:#78451550;--border-gold:#84450088;
+  --gold-glow:#d28b1717;--gold-glow-md:#d28b1729;--gold-glow-lg:#d28b1740;
+}
+[data-theme="light"] .nav{background:#fffaf1f5}
+[data-theme="light"] .intro{background:linear-gradient(#fffaf1fa,#fffaf1ed 70%,#fffaf1cf),url('/assets/images/hero-skyline.jpg') center bottom/cover}
+[data-theme="light"] :is(.monogram,.intro h1,.modelControls span){color:var(--text-primary)}
+[data-theme="light"] :is(.intro p,.socials a,.sculpture small){color:var(--text-secondary)}
+[data-theme="light"] :is(.actions a,.modelControls button){border-color:var(--border-light);color:var(--text-primary)}
+[data-theme="light"] .actions a:first-child{color:white}
+[data-theme="light"] .sculpture canvas{filter:brightness(.59) saturate(1.65)}
+[data-theme="light"] .sculpture:before{filter:invert(1)}
+[data-theme="light"] .contact__bg:after{background:linear-gradient(var(--bg-primary),#fffaf1e8,var(--bg-primary))}
+[data-theme="light"] .project-card__image{--gold:#ffbd56;--gold-light:#ffe3a5}
+[data-theme="light"] :is(.socials a,.modelControls button):hover{color:var(--gold)}

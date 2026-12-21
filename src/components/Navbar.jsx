@@ -1,7 +1,16 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { ArrowRight, Menu, X, Moon, Sun } from 'lucide-react';
 
 export default function Navbar({ activeSection = 'hero' }) {
+  const [light, setLight] = useState(() => document.documentElement.dataset.theme === 'light');
+  const themeLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  useEffect(() => {
+    const theme = light ? 'light' : 'dark';
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content = light ? '#fffaf1' : '#0a0a0c';
+    try { localStorage.setItem('portfolio-theme', theme); } catch {}
+  }, [light]);
+
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -73,6 +82,10 @@ export default function Navbar({ activeSection = 'hero' }) {
           </a>
         </div>
 
+        <button className="themeToggle" title={themeLabel} aria-label={themeLabel}
+          onClick={() => setLight(value => !value)}>
+          {light ? <Moon size={20}/> : <Sun size={20}/>}
+        </button>
         <button
           className={`nav__hamburger ${mobileMenuOpen ? 'open' : ''}`}
           id="navHamburger"

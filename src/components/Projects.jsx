@@ -356,7 +356,7 @@ export default function Projects({ projects }) {
                     right: '16px',
                     background: 'rgba(10, 10, 12, 0.8)',
                     border: '1px solid var(--border-subtle)',
-                    color: 'var(--text-primary)',
+                    color: '#fff',
                     borderRadius: '50%',
                     width: '36px',
                     height: '36px',

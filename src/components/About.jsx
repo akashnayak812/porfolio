@@ -213,8 +213,8 @@ export default function About({ personal }) {
                   <div className="about__stat-icon">
                     <Award size={24} />
                   </div>
-                  <div className="about__stat-label">Current GPA</div>
-                  <div className="about__stat-value">8.63 / 10.0</div>
+                  <div className="about__stat-label">Current CGPA</div>
+                  <div className="about__stat-value">{personal.cgpa}</div>
                 </div>
 
                 <div className="about__stat">
