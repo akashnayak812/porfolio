@@ -1,6 +1,5 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
-import { BatmanLogo } from './Icons';
 
 export default function Footer({ name }) {
   const scrollToTop = () => {
@@ -20,7 +19,7 @@ export default function Footer({ name }) {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-          <BatmanLogo size={24} className="gold" />
+          <strong className="monogram">AD<span>.</span></strong>
           <p className="footer__text" style={{ margin: 0 }}>
             Designed & built with purpose by <span className="gold">{name}</span>
           </p>

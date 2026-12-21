@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { BatmanLogo } from './Icons';
 import { ArrowRight, Menu, X } from 'lucide-react';
 
 export default function Navbar({ activeSection = 'hero' }) {
@@ -47,7 +46,7 @@ export default function Navbar({ activeSection = 'hero' }) {
           aria-label="Akash Degavath — Home"
           onClick={(e) => handleLinkClick(e, '#hero')}
         >
-          <BatmanLogo size={36} className="nav__logo-bat" />
+          <strong className="monogram">AD<span>.</span></strong>
         </a>
 
         <div className={`nav__links ${mobileMenuOpen ? 'open' : ''}`} id="navLinks" role="menubar">

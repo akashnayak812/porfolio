@@ -1,7 +1,7 @@
 import React from 'react';
 import { Download, ExternalLink, FileCheck } from 'lucide-react';
 
-export default function ResumeSection({ resumePath = '/assets/resume.pdf' }) {
+export default function ResumeSection({ resumePath = './assets/resume.pdf' }) {
   return (
     <section className="resume" id="resume">
       <div className="container">

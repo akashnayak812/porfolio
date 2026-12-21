@@ -143,7 +143,7 @@ export default function About({ personal }) {
                   }}
                 >
                   <img
-                    src={personal.avatar || '/assets/images/profile.jpg'}
+                    src={personal.avatar || './assets/images/profile.jpg'}
                     alt={personal.name}
                     style={{
                       width: '100%',

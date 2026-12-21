@@ -7,7 +7,7 @@ export const PORTFOLIO_DATA = {
   /* ── Personal Info ─────────────────────────────────────── */
   personal: {
     name: "Akash Degavath",
-    avatar: "/assets/images/profile.jpg",
+    avatar: "./assets/images/profile.jpg",
     tagline: "Computer Science Undergraduate & Full-Stack Developer",
     phone: "+91-9391236693",
     email: "akashswaero@gmail.com",
@@ -26,7 +26,7 @@ export const PORTFOLIO_DATA = {
       "Open Source",
       "Hackathons",
     ],
-    resumePath: "/assets/resume.pdf",
+    resumePath: "./assets/resume.pdf",
     stats: [
       { label: "Education", value: "B.E. in CSE, Vasavi CE", icon: "graduation" },
       { label: "Current GPA", value: "8.63 / 10.0", icon: "award" },

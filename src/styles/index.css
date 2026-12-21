@@ -1504,3 +1504,70 @@ ul, ol {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 168, 67, 0.15);
 }
 
+
+:root{--gold:#ffb644;--gold-light:#ffcb78;--text-secondary:#b5b4b2}
+.monogram{font:800 32px var(--font-heading);letter-spacing:-2px;color:white}
+.monogram span,.intro h1 span{color:var(--gold)}
+.nav__inner{max-width:1136px}
+.intro{
+  background:radial-gradient(ellipse at 74% 49%,#f0921010,transparent 39%),#090a0c;
+  border-bottom:1px solid var(--border-subtle);
+  padding:0;
+}
+.introGrid{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:100svh;padding-block:112px 60px}
+.eyebrow,.modelControls span,.sculpture small{
+  font:500 11px/1.6 ui-monospace,monospace;letter-spacing:1.55px;text-transform:uppercase
+}
+.eyebrow{display:flex;align-items:center;gap:13px;color:var(--gold)}
+.eyebrow:before{content:'';width:34px;height:2px;background:currentColor}
+.intro h1{font:700 clamp(64px,7.85vw,104px)/.96 var(--font-heading);letter-spacing:-.055em;margin:25px 0;color:#faf9f6}
+.intro p{font-size:clamp(16px,1.35vw,18px);line-height:1.75;color:#b9b9be;max-width:465px}
+.actions,.socials,.modelControls,.actions a{display:flex;align-items:center}
+.actions{gap:14px;margin:32px 0}
+.actions a{gap:10px;padding:14px 22px;border:1px solid #ffffff38;border-radius:8px;font-size:15px;font-weight:600;color:white;transition:.25s}
+.actions a:first-child{background:var(--gold);color:#100c06;border-color:transparent}
+.actions a:hover{transform:translateY(-4px);box-shadow:0 8px 32px #ffac2022}
+.actions svg,.socials svg{width:20px;height:20px}
+.socials{gap:23px}
+.socials a,.sculpture small{color:#ababaf}
+.socials a:hover,.modelControls button:hover{color:var(--gold)}
+.sculpture{text-align:center;position:relative}
+.sculpture:before{content:'';position:absolute;inset:0 0 12%;background:radial-gradient(#ffffff24 .8px,transparent 1px) center/22px 22px;mask-image:radial-gradient(ellipse,black 35%,transparent 75%);pointer-events:none}
+.sculpture canvas{position:relative;width:100%;aspect-ratio:1.12;display:block;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 0 9px #ff980052)}
+.sculpture canvas:active{cursor:grabbing}
+.modelControls{justify-content:center;gap:12px;margin:6px 0 10px}
+.modelControls span{width:152px;color:#eee}
+.modelControls button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #ffffff30;border-radius:50%;color:#ddd;background:#ffffff05;cursor:pointer}
+.modelControls svg{width:16px}
+.sculpture small{font-size:10px}
+.projectMix{display:flex;gap:5px;margin:0 0 28px}
+.projectMix button{height:22px;border:none;background:transparent;cursor:pointer;display:flex;align-items:center}
+.projectMix button:after{content:'';width:100%;height:6px;border-radius:4px;background:currentColor;transition:height .2s}
+.projectMix button:hover:after,.projectMix button:focus-visible:after{height:14px}
+@media(prefers-reduced-motion:no-preference){
+  .introGrid>div:first-child,.project-card.revealed{animation:arrive .65s ease-out backwards}
+  @keyframes arrive{from{opacity:0;translate:0 18px}}
+  @supports(animation-timeline:view()){
+    section:not(.intro) .section-title, .about__stats, .projectMix{animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 95%}
+  }
+}
+@media(max-width:800px){
+  .introGrid{grid-template-columns:1fr;padding-block:122px 48px;gap:18px}
+  .introGrid>div{width:100%;max-width:540px;margin:auto}
+  .intro h1{font-size:clamp(54px,15.7vw,84px)}
+  .actions a{padding:12px 14px;font-size:14px}
+  .eyebrow{font-size:10px;letter-spacing:1px}
+  .actions{flex-wrap:wrap}
+}
+
+.projectArt{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 44%,color-mix(in srgb,currentColor 34%,#101218),#090b10 78%)}
+.projectArt svg{width:100%;height:100%;display:block}
+.projectArt svg svg{width:96px;height:96px;filter:drop-shadow(0 0 10px currentColor)}
+.artOrbit{transform-origin:320px 166px}
+.intro{background:linear-gradient(180deg,#090a0cf7 10%,#090a0cd9 68%,#090a0c99),url('/assets/images/hero-skyline.jpg') center bottom/cover}
+@media(prefers-reduced-motion:no-preference){
+  .project-card:is(:hover,:focus-within) .artOrbit{animation:artSpin 5s linear infinite}
+  .project-card:is(:hover,:focus-within) .flightPath{animation:fly 2s linear infinite}
+  @keyframes artSpin{to{transform:rotate(360deg)}}
+  @keyframes fly{to{stroke-dashoffset:-114}}
+}

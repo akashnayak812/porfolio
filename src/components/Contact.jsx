@@ -31,7 +31,7 @@ export default function Contact({ personal, profiles }) {
   return (
     <section className="contact" id="contact">
       <div className="contact__bg" aria-hidden="true">
-        <img src="/assets/images/contact-bg.jpg" alt="" loading="lazy" />
+        <img src="./assets/images/contact-bg.jpg" alt="" loading="lazy" />
       </div>
 
       <div className="container contact__content">

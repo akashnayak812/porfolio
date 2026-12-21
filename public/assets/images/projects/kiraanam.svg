@@ -45,12 +45,12 @@
     </g>
   </g>
 
-  <!-- Title & Subtitle -->
+  <!-- Title &amp; Subtitle -->
   <text x="156" y="112" font-family="Outfit, sans-serif" font-weight="800" font-size="34" fill="#f0ece4" letter-spacing="1">
     Kiraanam
   </text>
   <text x="156" y="142" font-family="Inter, sans-serif" font-weight="600" font-size="12" fill="#d4a843" letter-spacing="2">
-    MODERN STORE MANAGEMENT & REAL-TIME POS
+    MODERN STORE MANAGEMENT &amp; REAL-TIME POS
   </text>
 
   <!-- Divider Line -->

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pages": "npm run build && cp dist/index.html index.html && cp -R dist/published . && cp -R dist/assets ."
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

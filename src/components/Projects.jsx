@@ -1,3 +1,4 @@
+import ProjectArt from './ProjectArt';
 import React, { useState } from 'react';
 import {
   Github,
@@ -66,7 +67,7 @@ export default function Projects({ projects }) {
           >
             {categories.map((cat) => (
               <button
-                key={cat}
+                key={cat} aria-pressed={activeFilter===cat}
                 onClick={() => setActiveFilter(cat)}
                 style={{
                   padding: '0.45rem 1.15rem',
@@ -105,10 +106,20 @@ export default function Projects({ projects }) {
           </div>
         </div>
 
-        {/* Projects Grid with 3D Tilt */}
+        <div className="projectMix" role="group" aria-label="Filter by share of projects">
+          {categories.slice(1).map((category,i)=>{
+            const count=projects.filter(p=>p.category===category).length
+            const label=category+' · '+count+' of '+projects.length+' projects'
+            return <button key={category} title={label} aria-label={label}
+              aria-pressed={activeFilter===category}
+              onClick={()=>setActiveFilter(activeFilter===category?'All':category)}
+              style={{flex:count,color:['#ffb644','#74caba','#a698ff','#ef8883'][i],
+                opacity:activeFilter==='All'||activeFilter===category?1:.25}}/>
+          })}
+        </div>
         <div className="projects__grid" id="projectsGrid">
           {filteredProjects.map((project, idx) => {
-            const imagePath = `/assets/images/projects/${project.id}.svg`;
+
 
             return (
               <article
@@ -133,22 +144,11 @@ export default function Projects({ projects }) {
                     borderBottom: '1px solid var(--border-subtle)',
                     cursor: 'pointer',
                   }}
+                  role="button" tabIndex={0} aria-label={`Explore ${project.title}`}
+                  onKeyDown={e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();setSelectedProject(project)}}}
                   onClick={() => setSelectedProject(project)}
                 >
-                  <img
-                    src={imagePath}
-                    alt={`Preview banner for ${project.title}`}
-                    loading="lazy"
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      transition: 'transform 0.5s ease',
-                    }}
-                    onError={(e) => {
-                      e.currentTarget.style.display = 'none';
-                    }}
-                  />
+                  <ProjectArt project={project}/>
                   <div
                     style={{
                       position: 'absolute',
@@ -344,7 +344,7 @@ export default function Projects({ projects }) {
               {/* Modal Banner */}
               <div style={{ position: 'relative', aspectRatio: '16 / 9', overflow: 'hidden' }}>
                 <img
-                  src={`/assets/images/projects/${selectedProject.id}.svg`}
+                  src={`./assets/images/projects/${selectedProject.id}.svg`}
                   alt={selectedProject.title}
                   style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 />

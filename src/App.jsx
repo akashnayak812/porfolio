@@ -9,7 +9,6 @@ import Achievements from './components/Achievements';
 import ResumeSection from './components/ResumeSection';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import ParticleEmbers from './components/ParticleEmbers';
 import { PORTFOLIO_DATA } from './data/portfolioData';
 
 export default function App() {
@@ -38,14 +37,12 @@ export default function App() {
       {/* Film grain noise overlay */}
       <div className="noise-overlay" aria-hidden="true"></div>
 
-      {/* Floating Gotham gold atmospheric embers */}
-      <ParticleEmbers />
 
       {/* Navigation */}
       <Navbar activeSection={activeSection} />
 
       {/* Hero Section with Three.js 3D Interactive Scene */}
-      <Hero personal={PORTFOLIO_DATA.personal} />
+      <Hero profiles={PORTFOLIO_DATA.profiles} personal={PORTFOLIO_DATA.personal} />
 
       {/* About Section */}
       <About personal={PORTFOLIO_DATA.personal} />
